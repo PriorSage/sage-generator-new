@@ -31,7 +31,7 @@ export default function Play({ location, history }) {
 
       {isAnimating && (
       <>
-        <h2></h2>
+        
         <h1>{params.get('title')}</h1>
         <h3 className={isShowingHours}>-{params.get('subtitle')}-</h3>
       </>
